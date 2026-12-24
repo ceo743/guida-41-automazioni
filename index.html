@@ -215,7 +215,6 @@ drawParticles();window.addEventListener('resize',drawParticles);
 })();
 
 // ===== FORM SUBMIT =====
-// TODO: Replace this Zapier webhook URL with the one connected to your Kajabi form
 function submitForm(e){
   e.preventDefault();
   var form=document.getElementById('leadForm');
@@ -250,7 +249,7 @@ function submitForm(e){
     marketing_consent:document.getElementById('fieldMarketing').checked?'yes':'no',
     lead_magnet:'41_automazioni'
   });
-  fetch('https://hooks.zapier.com/hooks/catch/6421650/u71btvz/',{
+  fetch('https://commercialista-ai.davidecaiazzo.it/dc-academy/modulo/guida41',{
     method:'POST',
     body:data
   }).catch(function(){});
